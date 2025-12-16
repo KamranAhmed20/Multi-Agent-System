@@ -1,0 +1,35 @@
+[COORDINATOR] Processing Query #1
+[COORDINATOR] Query: Research transformer architectures, analyze their computational efficiency, and summarize key trade-offs.
+
+[COORDINATOR] Complexity Detection: complex
+[COORDINATOR] Keywords Extracted: ['transformer', 'architectures', 'computational', 'efficiency', 'key']
+
+[COORDINATOR] Checking memory for similar queries...
+[COORDINATOR] No similar records found in memory.
+
+[COORDINATOR] Routing to agents...
+
+[COORDINATOR] -> Complex Query Handler
+[COORDINATOR] Calling ResearchAgent...
+
+[RESEARCH_AGENT] Topic: transformer
+[RESEARCH_AGENT] Source: Attention Is All You Need - Research Papers DB
+
+[COORDINATOR] Calling AnalysisAgent (type: efficiency)...
+
+[ANALYSIS_AGENT] Analysis Type: efficiency
+[ANALYSIS_AGENT] Confidence: 0.90
+
+
+[COORDINATOR] Storing results in memory...
+[COORDINATOR] Results stored successfully.
+
+================================================================================
+COMPLEX QUERY RESPONSE
+Topic: transformer
+Research Content: Transformers are neural network architectures based on self-attention mechanisms. Key characteristics: Parallel processing of sequences (unlike RNNs), Multi-head attention allows the model to focus on different parts of input simultaneously, Positional encoding preserves sequence order information. Computational efficiency: O(n^2) complexity due to attention mechanism, but highly parallelizable. Trade-offs: High memory usage during training, requires large datasets, but excellent for NLP tasks.
+
+Analysis (efficiency):
+Efficiency Analysis: Found 3 efficiency-related factors. Computational complexity explicitly mentioned. Parallelization potential identified. Recommend profiling for specific use case.
+Analysis Confidence: 0.90
+Source: Attention Is All You Need - Research Papers DB

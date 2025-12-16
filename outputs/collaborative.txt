@@ -1,0 +1,35 @@
+[COORDINATOR] Processing Query #1
+[COORDINATOR] Query: Compare two machine-learning approaches and recommend which is better for our use case.
+
+[COORDINATOR] Complexity Detection: complex
+[COORDINATOR] Keywords Extracted: ['two', 'machine', 'learning', 'approaches', 'which']
+
+[COORDINATOR] Checking memory for similar queries...
+[COORDINATOR] No similar records found in memory.
+
+[COORDINATOR] Routing to agents...
+
+[COORDINATOR] -> Complex Query Handler
+[COORDINATOR] Calling ResearchAgent...
+
+[RESEARCH_AGENT] Topic: neural networks
+[RESEARCH_AGENT] Source: ML Fundamentals Database v1.0
+
+[COORDINATOR] Calling AnalysisAgent (type: comparison)...
+
+[ANALYSIS_AGENT] Analysis Type: comparison
+[ANALYSIS_AGENT] Confidence: 0.60
+
+
+[COORDINATOR] Storing results in memory...
+[COORDINATOR] Results stored successfully.
+
+================================================================================
+COMPLEX QUERY RESPONSE
+Topic: neural networks
+Research Content: Neural networks are computational models inspired by biological neurons. Main types include: 1) Feedforward Networks - data flows in one direction, used for classification and regression. 2) Convolutional Neural Networks (CNNs) - specialized for image processing with convolutional layers. 3) Recurrent Neural Networks (RNNs) - process sequential data with feedback loops. 4) Transformers - use attention mechanisms for parallel processing of sequences. 5) Autoencoders - unsupervised learning for dimensionality reduction.
+
+Analysis (comparison):
+Limited comparison data available. Recommend gathering more information on alternative approaches.
+Analysis Confidence: 0.60
+Source: ML Fundamentals Database v1.0

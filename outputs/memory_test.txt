@@ -1,0 +1,24 @@
+[COORDINATOR] Processing Query #1
+[COORDINATOR] Query: What did we discuss about neural networks earlier?
+
+[COORDINATOR] Complexity Detection: memory
+[COORDINATOR] Keywords Extracted: ['discuss', 'about', 'neural', 'networks', 'earlier']
+
+[COORDINATOR] Checking memory for similar queries...
+[COORDINATOR] No similar records found in memory.
+
+[COORDINATOR] Routing to agents...
+
+[COORDINATOR] -> Memory Query Handler
+[COORDINATOR] Searching conversation history...
+
+[MEMORY_AGENT] No relevant records found.
+
+
+[COORDINATOR] Storing results in memory...
+[COORDINATOR] Results stored successfully.
+
+================================================================================
+MEMORY QUERY RESPONSE
+Query: What did we discuss about neural networks earlier?
+No relevant records found in conversation history.

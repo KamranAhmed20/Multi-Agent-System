@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  krr-system:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: krr-multi-agent-system
+    volumes:
+      - ./outputs:/app/outputs
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python main.py
+    networks:
+      - krr-network
+
+networks:
+  krr-network:
+    driver: bridge

@@ -1,0 +1,27 @@
+[COORDINATOR] Processing Query #1
+[COORDINATOR] Query: What are the main types of neural networks?
+
+[COORDINATOR] Complexity Detection: simple
+[COORDINATOR] Keywords Extracted: ['main', 'types', 'neural', 'networks']
+
+[COORDINATOR] Checking memory for similar queries...
+[COORDINATOR] No similar records found in memory.
+
+[COORDINATOR] Routing to agents...
+
+[COORDINATOR] -> Simple Query Handler
+[COORDINATOR] Calling ResearchAgent...
+
+[RESEARCH_AGENT] Topic: neural networks
+[RESEARCH_AGENT] Source: ML Fundamentals Database v1.0
+
+
+[COORDINATOR] Storing results in memory...
+[COORDINATOR] Results stored successfully.
+
+================================================================================
+SIMPLE QUERY RESPONSE
+Topic: neural networks
+Content: Neural networks are computational models inspired by biological neurons. Main types include: 1) Feedforward Networks - data flows in one direction, used for classification and regression. 2) Convolutional Neural Networks (CNNs) - specialized for image processing with convolutional layers. 3) Recurrent Neural Networks (RNNs) - process sequential data with feedback loops. 4) Transformers - use attention mechanisms for parallel processing of sequences. 5) Autoencoders - unsupervised learning for dimensionality reduction.
+Source: ML Fundamentals Database v1.0
+Confidence: 0.75
